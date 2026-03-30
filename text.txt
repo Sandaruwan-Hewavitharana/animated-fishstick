@@ -1,0 +1,5 @@
+https://drive.google.com/file/d/1AJ0arjs2Tr_nWWup5IpT2uBI0G3pl0IE/view?usp=sharing
+
+sudo apt update && sudo apt upgrade
+sudo apt install python3
+sudo apt install python3-pip python3-venv
